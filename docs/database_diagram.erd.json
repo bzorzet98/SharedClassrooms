@@ -64,8 +64,8 @@
           "03h96yx8f04lo8b07d0pqrpno"
         ],
         "ui": {
-          "x": -663.1664,
-          "y": 14.6668
+          "x": -586.7778,
+          "y": -32.5556
         }
       },
       "03h96p2vtph0tup3vwtwrx2e5": {
@@ -97,8 +97,8 @@
           "03h96uneobykrnv4emwdndmfg"
         ],
         "ui": {
-          "x": 357.625,
-          "y": 259.0625
+          "x": 263.181,
+          "y": 225.7287
         }
       },
       "03h96pt8842gyb9noi5w27nl3": {
@@ -143,8 +143,8 @@
           "03h96yqjr1jb5j8dupl17xmf4"
         ],
         "ui": {
-          "x": -582.6113,
-          "y": -168.6662
+          "x": -581.2224,
+          "y": -213.1107
         }
       }
     },
@@ -564,8 +564,8 @@
         "id": "03h96y40cp7acehtnfr1a131w",
         "value": "              SELECT            INSERT              UPDATE                        DELETE\nprofiles      own only          nobody(trigger)     own only                      nobody(cascade)\nboards        owner+members     any auth user       owner only                    owner only\nboard_members owner+members     owner only          owner only(role)              owner OR self\nnotes         owner+members     owner+members       author only                   author OR board owner\ntasks         owner+members     owner+members       creator(all) OR member(status only)   creator OR board owner\napp_config    everyone          nobody              nobody                        nobody",
         "ui": {
-          "x": -278.6006,
-          "y": 145.1781,
+          "x": -127.2114,
+          "y": -208.9887,
           "width": 649.3333333333337,
           "height": 140.27777777777783
         }
