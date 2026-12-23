@@ -1,0 +1,575 @@
+{
+  "$schema": "https://raw.githubusercontent.com/dineug/erd-editor/main/json-schema/schema.json",
+  "version": "3.0.0",
+  "settings": {
+    "originX": 0,
+    "originY": 0,
+    "zoomLevel": 1,
+    "show": 431,
+    "database": 4,
+    "databaseName": "",
+    "canvasType": "ERD",
+    "language": 1,
+    "tableNameCase": 4,
+    "columnNameCase": 2,
+    "bracketType": 1,
+    "relationshipDataTypeSync": true,
+    "columnOrder": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "maxWidthComment": -1,
+    "lockSettings": 63
+  },
+  "doc": {
+    "tableIds": [
+      "03h96oiwd4henupablmpwvlwb",
+      "03h96p2vtph0tup3vwtwrx2e5",
+      "03h96pjsnr530onghy2xvmtx1",
+      "03h96pt8842gyb9noi5w27nl3",
+      "03h96r0su8s0jrszg3eq6gv92",
+      "03h96yqjr1jb5j8dupaze4d7u"
+    ],
+    "relationshipIds": [
+      "03h96sbofinpcx3k26xpm7s4b",
+      "03h96svapeo85b6g6ibx04vcc",
+      "03h96t0c0fc24j6ynb0jp326h",
+      "03h96tfm21liabsxx640pbjp0",
+      "03h96tly0bpjw22ia0r34qwl5",
+      "03h96tymighljgfbyn8cv0es7",
+      "03h96u2hkya5x7j5mvx823dx7",
+      "03h96u5d88imwivxbeefew3pr",
+      "03h96yx8f04lo8b07d2d8mprb"
+    ],
+    "memoIds": [
+      "03h96y40cp7acehtnfr1a131w"
+    ]
+  },
+  "collections": {
+    "tableEntities": {
+      "03h96oiwd4henupablmpwvlwb": {
+        "id": "03h96oiwd4henupablmpwvlwb",
+        "name": "profiles",
+        "columnIds": [
+          "03h96sb2829exn31trsy884in",
+          "03h96ojhe74wlq7en950a2zg2",
+          "03h96ojl151jm1y4asa2ig8fg",
+          "03h96ojo14zvva9b2qiirk0qk",
+          "03h96ovhnt97qitbdyem84754",
+          "03h96yx8f04lo8b07d0pqrpno"
+        ],
+        "ui": {
+          "x": -586.7778,
+          "y": -32.5556
+        }
+      },
+      "03h96p2vtph0tup3vwtwrx2e5": {
+        "id": "03h96p2vtph0tup3vwtwrx2e5",
+        "name": "boards",
+        "columnIds": [
+          "03h96szts7w1ojwslywyy8kq2",
+          "03h96sbof7mps8eknp5v72qqm",
+          "03h96p6tionaxbxlzqjxvywtb",
+          "03h96p6v3ssch4xtbbiuhx4mo",
+          "03h96p6wmmtycl93plkemzcms",
+          "03h96p6y4v087oj8lj531geze",
+          "03h96p6z7wfa4ziobbl996ubh"
+        ],
+        "ui": {
+          "x": -461.1662,
+          "y": 272.7776
+        }
+      },
+      "03h96pjsnr530onghy2xvmtx1": {
+        "id": "03h96pjsnr530onghy2xvmtx1",
+        "name": "notes",
+        "columnIds": [
+          "03h96plov2qp2c8pekzjztna0",
+          "03h96tfm21liabsxx622l9byv",
+          "03h96tymighljgfbyn68fm0ei",
+          "03h96pltqivpdekjeqkre53o6",
+          "03h96pluykq7tue228iyvozs6",
+          "03h96uneobykrnv4emwdndmfg"
+        ],
+        "ui": {
+          "x": 263.181,
+          "y": 225.7287
+        }
+      },
+      "03h96pt8842gyb9noi5w27nl3": {
+        "id": "03h96pt8842gyb9noi5w27nl3",
+        "name": "tasks",
+        "columnIds": [
+          "03h96pu3hzy1zp329r48wjiga",
+          "03h96tly0bpjw22ia0pqwxqgp",
+          "03h96u2hkya5x7j5mvvmakqun",
+          "03h96u5d836saxumppr2y3rks",
+          "03h96pu7con2z8ay3amyf0soz",
+          "03h96pu8m3szqxs1js0l18yg5",
+          "03h96puapwi59mipswujmq9m7",
+          "03h96pubhjqdkb976019f2shy",
+          "03h96urizhi9qtq6asx0f41ik"
+        ],
+        "ui": {
+          "x": -32.2423,
+          "y": 541.9164
+        }
+      },
+      "03h96r0su8s0jrszg3eq6gv92": {
+        "id": "03h96r0su8s0jrszg3eq6gv92",
+        "name": "board_members",
+        "columnIds": [
+          "03h96t0c0fc24j6ynaxi3i3by",
+          "03h96svaostd5b45qikfpengb",
+          "03h96r3mae2kzvo34z2ed8h0b",
+          "03h96r3n8ezklc63c7qtm05d2"
+        ],
+        "ui": {
+          "x": 217.6719,
+          "y": -5.5625
+        }
+      },
+      "03h96yqjr1jb5j8dupaze4d7u": {
+        "id": "03h96yqjr1jb5j8dupaze4d7u",
+        "name": "auth.users",
+        "columnIds": [
+          "03h96yqjr1jb5j8dupdnkl4ml",
+          "03h96yqjr1jb5j8dupfw36p2b",
+          "03h96yqjr1jb5j8dupl17xmf4"
+        ],
+        "ui": {
+          "x": -581.2224,
+          "y": -213.1107
+        }
+      }
+    },
+    "tableColumnEntities": {
+      "03h96ojhe74wlq7en950a2zg2": {
+        "id": "03h96ojhe74wlq7en950a2zg2",
+        "tableId": "03h96oiwd4henupablmpwvlwb",
+        "name": "full_name",
+        "dataType": "TEXT",
+        "options": 0
+      },
+      "03h96ojl151jm1y4asa2ig8fg": {
+        "id": "03h96ojl151jm1y4asa2ig8fg",
+        "tableId": "03h96oiwd4henupablmpwvlwb",
+        "name": "email",
+        "dataType": "TEXT",
+        "options": 0
+      },
+      "03h96ojo14zvva9b2qiirk0qk": {
+        "id": "03h96ojo14zvva9b2qiirk0qk",
+        "tableId": "03h96oiwd4henupablmpwvlwb",
+        "name": "avatar_url",
+        "dataType": "TEXT",
+        "options": 0
+      },
+      "03h96ovhnt97qitbdyem84754": {
+        "id": "03h96ovhnt97qitbdyem84754",
+        "tableId": "03h96oiwd4henupablmpwvlwb",
+        "name": "created_at",
+        "dataType": "TIMESTAMP",
+        "options": 0
+      },
+      "03h96sb2829exn31trsy884in": {
+        "id": "03h96sb2829exn31trsy884in",
+        "tableId": "03h96oiwd4henupablmpwvlwb",
+        "name": "id",
+        "dataType": "UUID",
+        "options": 2
+      },
+      "03h96yx8f04lo8b07d0pqrpno": {
+        "id": "03h96yx8f04lo8b07d0pqrpno",
+        "tableId": "03h96oiwd4henupablmpwvlwb",
+        "name": "auth.users_id",
+        "dataType": "UUID",
+        "options": 8
+      },
+      "03h96p6tionaxbxlzqjxvywtb": {
+        "id": "03h96p6tionaxbxlzqjxvywtb",
+        "tableId": "03h96p2vtph0tup3vwtwrx2e5",
+        "name": "boardname",
+        "dataType": "TEXT",
+        "options": 0
+      },
+      "03h96p6v3ssch4xtbbiuhx4mo": {
+        "id": "03h96p6v3ssch4xtbbiuhx4mo",
+        "tableId": "03h96p2vtph0tup3vwtwrx2e5",
+        "name": "description",
+        "dataType": "LONGTEXT",
+        "options": 0
+      },
+      "03h96p6wmmtycl93plkemzcms": {
+        "id": "03h96p6wmmtycl93plkemzcms",
+        "tableId": "03h96p2vtph0tup3vwtwrx2e5",
+        "name": "is_shared",
+        "dataType": "BOOLEAN",
+        "options": 0
+      },
+      "03h96p6y4v087oj8lj531geze": {
+        "id": "03h96p6y4v087oj8lj531geze",
+        "tableId": "03h96p2vtph0tup3vwtwrx2e5",
+        "name": "invite_code",
+        "dataType": "TEXT",
+        "options": 0
+      },
+      "03h96p6z7wfa4ziobbl996ubh": {
+        "id": "03h96p6z7wfa4ziobbl996ubh",
+        "tableId": "03h96p2vtph0tup3vwtwrx2e5",
+        "name": "created_at",
+        "dataType": "TIMESTAMP",
+        "options": 0
+      },
+      "03h96sbof7mps8eknp5v72qqm": {
+        "id": "03h96sbof7mps8eknp5v72qqm",
+        "tableId": "03h96p2vtph0tup3vwtwrx2e5",
+        "name": "owner_id",
+        "dataType": "UUID",
+        "options": 8
+      },
+      "03h96szts7w1ojwslywyy8kq2": {
+        "id": "03h96szts7w1ojwslywyy8kq2",
+        "tableId": "03h96p2vtph0tup3vwtwrx2e5",
+        "name": "id",
+        "dataType": "UUID",
+        "options": 10
+      },
+      "03h96plov2qp2c8pekzjztna0": {
+        "id": "03h96plov2qp2c8pekzjztna0",
+        "tableId": "03h96pjsnr530onghy2xvmtx1",
+        "name": "id",
+        "dataType": "UUID",
+        "options": 0
+      },
+      "03h96pltqivpdekjeqkre53o6": {
+        "id": "03h96pltqivpdekjeqkre53o6",
+        "tableId": "03h96pjsnr530onghy2xvmtx1",
+        "name": "content",
+        "dataType": "LONGTEXT",
+        "options": 0
+      },
+      "03h96pluykq7tue228iyvozs6": {
+        "id": "03h96pluykq7tue228iyvozs6",
+        "tableId": "03h96pjsnr530onghy2xvmtx1",
+        "name": "created_at",
+        "dataType": "TIMESTAMP",
+        "options": 0
+      },
+      "03h96tfm21liabsxx622l9byv": {
+        "id": "03h96tfm21liabsxx622l9byv",
+        "tableId": "03h96pjsnr530onghy2xvmtx1",
+        "name": "board_id",
+        "dataType": "UUID",
+        "options": 8
+      },
+      "03h96tymighljgfbyn68fm0ei": {
+        "id": "03h96tymighljgfbyn68fm0ei",
+        "tableId": "03h96pjsnr530onghy2xvmtx1",
+        "name": "author_id",
+        "dataType": "UUID",
+        "options": 8
+      },
+      "03h96uneobykrnv4emwdndmfg": {
+        "id": "03h96uneobykrnv4emwdndmfg",
+        "tableId": "03h96pjsnr530onghy2xvmtx1",
+        "name": "updated_at",
+        "dataType": "TIMESTAMP",
+        "options": 0
+      },
+      "03h96pu3hzy1zp329r48wjiga": {
+        "id": "03h96pu3hzy1zp329r48wjiga",
+        "tableId": "03h96pt8842gyb9noi5w27nl3",
+        "name": "id",
+        "dataType": "UUID",
+        "options": 0
+      },
+      "03h96pu7con2z8ay3amyf0soz": {
+        "id": "03h96pu7con2z8ay3amyf0soz",
+        "tableId": "03h96pt8842gyb9noi5w27nl3",
+        "name": "title",
+        "dataType": "TEXT",
+        "options": 0
+      },
+      "03h96pu8m3szqxs1js0l18yg5": {
+        "id": "03h96pu8m3szqxs1js0l18yg5",
+        "tableId": "03h96pt8842gyb9noi5w27nl3",
+        "name": "status",
+        "dataType": "TEXT",
+        "options": 0
+      },
+      "03h96puapwi59mipswujmq9m7": {
+        "id": "03h96puapwi59mipswujmq9m7",
+        "tableId": "03h96pt8842gyb9noi5w27nl3",
+        "name": "due_date",
+        "dataType": "DATE",
+        "options": 0
+      },
+      "03h96pubhjqdkb976019f2shy": {
+        "id": "03h96pubhjqdkb976019f2shy",
+        "tableId": "03h96pt8842gyb9noi5w27nl3",
+        "name": "created_at",
+        "dataType": "TIMESTAMP",
+        "options": 0
+      },
+      "03h96tly0bpjw22ia0pqwxqgp": {
+        "id": "03h96tly0bpjw22ia0pqwxqgp",
+        "tableId": "03h96pt8842gyb9noi5w27nl3",
+        "name": "board_id",
+        "dataType": "UUID",
+        "options": 8
+      },
+      "03h96u2hkya5x7j5mvvmakqun": {
+        "id": "03h96u2hkya5x7j5mvvmakqun",
+        "tableId": "03h96pt8842gyb9noi5w27nl3",
+        "name": "created_by",
+        "dataType": "UUID",
+        "options": 8
+      },
+      "03h96u5d836saxumppr2y3rks": {
+        "id": "03h96u5d836saxumppr2y3rks",
+        "tableId": "03h96pt8842gyb9noi5w27nl3",
+        "name": "assigned_to",
+        "dataType": "UUID",
+        "options": 8
+      },
+      "03h96urizhi9qtq6asx0f41ik": {
+        "id": "03h96urizhi9qtq6asx0f41ik",
+        "tableId": "03h96pt8842gyb9noi5w27nl3",
+        "name": "updated_at",
+        "dataType": "TIMESTAMP",
+        "options": 0
+      },
+      "03h96r3mae2kzvo34z2ed8h0b": {
+        "id": "03h96r3mae2kzvo34z2ed8h0b",
+        "tableId": "03h96r0su8s0jrszg3eq6gv92",
+        "name": "role",
+        "dataType": "TEXT",
+        "options": 0
+      },
+      "03h96r3n8ezklc63c7qtm05d2": {
+        "id": "03h96r3n8ezklc63c7qtm05d2",
+        "tableId": "03h96r0su8s0jrszg3eq6gv92",
+        "name": "created_at",
+        "dataType": "TIMESTAMP",
+        "options": 0
+      },
+      "03h96svaostd5b45qikfpengb": {
+        "id": "03h96svaostd5b45qikfpengb",
+        "tableId": "03h96r0su8s0jrszg3eq6gv92",
+        "name": "users_id",
+        "dataType": "UUID",
+        "options": 8
+      },
+      "03h96t0c0fc24j6ynaxi3i3by": {
+        "id": "03h96t0c0fc24j6ynaxi3i3by",
+        "tableId": "03h96r0su8s0jrszg3eq6gv92",
+        "name": "board_id",
+        "dataType": "UUID",
+        "options": 8
+      },
+      "03h96yqjr1jb5j8dupdnkl4ml": {
+        "id": "03h96yqjr1jb5j8dupdnkl4ml",
+        "tableId": "03h96yqjr1jb5j8dupaze4d7u",
+        "name": "id",
+        "dataType": "UUID",
+        "options": 10
+      },
+      "03h96yqjr1jb5j8dupfw36p2b": {
+        "id": "03h96yqjr1jb5j8dupfw36p2b",
+        "tableId": "03h96yqjr1jb5j8dupaze4d7u",
+        "name": "email",
+        "dataType": "TEXT",
+        "options": 0
+      },
+      "03h96yqjr1jb5j8dupl17xmf4": {
+        "id": "03h96yqjr1jb5j8dupl17xmf4",
+        "tableId": "03h96yqjr1jb5j8dupaze4d7u",
+        "name": "created_at",
+        "dataType": "TIMESTAMP",
+        "options": 0
+      }
+    },
+    "relationshipEntities": {
+      "03h96sbofinpcx3k26xpm7s4b": {
+        "id": "03h96sbofinpcx3k26xpm7s4b",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03h96oiwd4henupablmpwvlwb",
+          "columnIds": [
+            "03h96sb2829exn31trsy884in"
+          ]
+        },
+        "end": {
+          "tableId": "03h96p2vtph0tup3vwtwrx2e5",
+          "columnIds": [
+            "03h96sbof7mps8eknp5v72qqm"
+          ]
+        }
+      },
+      "03h96svapeo85b6g6ibx04vcc": {
+        "id": "03h96svapeo85b6g6ibx04vcc",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03h96oiwd4henupablmpwvlwb",
+          "columnIds": [
+            "03h96sb2829exn31trsy884in"
+          ]
+        },
+        "end": {
+          "tableId": "03h96r0su8s0jrszg3eq6gv92",
+          "columnIds": [
+            "03h96svaostd5b45qikfpengb"
+          ]
+        }
+      },
+      "03h96t0c0fc24j6ynb0jp326h": {
+        "id": "03h96t0c0fc24j6ynb0jp326h",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03h96p2vtph0tup3vwtwrx2e5",
+          "columnIds": [
+            "03h96szts7w1ojwslywyy8kq2"
+          ]
+        },
+        "end": {
+          "tableId": "03h96r0su8s0jrszg3eq6gv92",
+          "columnIds": [
+            "03h96t0c0fc24j6ynaxi3i3by"
+          ]
+        }
+      },
+      "03h96tfm21liabsxx640pbjp0": {
+        "id": "03h96tfm21liabsxx640pbjp0",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03h96p2vtph0tup3vwtwrx2e5",
+          "columnIds": [
+            "03h96szts7w1ojwslywyy8kq2"
+          ]
+        },
+        "end": {
+          "tableId": "03h96pjsnr530onghy2xvmtx1",
+          "columnIds": [
+            "03h96tfm21liabsxx622l9byv"
+          ]
+        }
+      },
+      "03h96tly0bpjw22ia0r34qwl5": {
+        "id": "03h96tly0bpjw22ia0r34qwl5",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03h96p2vtph0tup3vwtwrx2e5",
+          "columnIds": [
+            "03h96szts7w1ojwslywyy8kq2"
+          ]
+        },
+        "end": {
+          "tableId": "03h96pt8842gyb9noi5w27nl3",
+          "columnIds": [
+            "03h96tly0bpjw22ia0pqwxqgp"
+          ]
+        }
+      },
+      "03h96tymighljgfbyn8cv0es7": {
+        "id": "03h96tymighljgfbyn8cv0es7",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03h96oiwd4henupablmpwvlwb",
+          "columnIds": [
+            "03h96sb2829exn31trsy884in"
+          ]
+        },
+        "end": {
+          "tableId": "03h96pjsnr530onghy2xvmtx1",
+          "columnIds": [
+            "03h96tymighljgfbyn68fm0ei"
+          ]
+        }
+      },
+      "03h96u2hkya5x7j5mvx823dx7": {
+        "id": "03h96u2hkya5x7j5mvx823dx7",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03h96oiwd4henupablmpwvlwb",
+          "columnIds": [
+            "03h96sb2829exn31trsy884in"
+          ]
+        },
+        "end": {
+          "tableId": "03h96pt8842gyb9noi5w27nl3",
+          "columnIds": [
+            "03h96u2hkya5x7j5mvvmakqun"
+          ]
+        }
+      },
+      "03h96u5d88imwivxbeefew3pr": {
+        "id": "03h96u5d88imwivxbeefew3pr",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03h96oiwd4henupablmpwvlwb",
+          "columnIds": [
+            "03h96sb2829exn31trsy884in"
+          ]
+        },
+        "end": {
+          "tableId": "03h96pt8842gyb9noi5w27nl3",
+          "columnIds": [
+            "03h96u5d836saxumppr2y3rks"
+          ]
+        }
+      },
+      "03h96yx8f04lo8b07d2d8mprb": {
+        "id": "03h96yx8f04lo8b07d2d8mprb",
+        "relationshipType": 8,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03h96yqjr1jb5j8dupaze4d7u",
+          "columnIds": [
+            "03h96yqjr1jb5j8dupdnkl4ml"
+          ]
+        },
+        "end": {
+          "tableId": "03h96oiwd4henupablmpwvlwb",
+          "columnIds": [
+            "03h96yx8f04lo8b07d0pqrpno"
+          ]
+        }
+      }
+    },
+    "memoEntities": {
+      "03h96y40cp7acehtnfr1a131w": {
+        "id": "03h96y40cp7acehtnfr1a131w",
+        "value": "              SELECT            INSERT              UPDATE                        DELETE\nprofiles      own only          nobody(trigger)     own only                      nobody(cascade)\nboards        owner+members     any auth user       owner only                    owner only\nboard_members owner+members     owner only          owner only(role)              owner OR self\nnotes         owner+members     owner+members       author only                   author OR board owner\ntasks         owner+members     owner+members       creator(all) OR member(status only)   creator OR board owner\napp_config    everyone          nobody              nobody                        nobody",
+        "ui": {
+          "x": -127.2114,
+          "y": -208.9887,
+          "width": 649.3333333333337,
+          "height": 140.27777777777783
+        }
+      }
+    }
+  }
+}
