@@ -1,29 +1,28 @@
-import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom'
-import { useAuth } from './context/AuthContext'
-import Login from './pages/auth/Login'
-import Register from './pages/auth/Register'
-import ResetPassword from './pages/auth/ResetPassword'
-import UpdatePassword from './pages/auth/UpdatePassword'
-import Dashboard from './pages/app/Dashboard'
+import { BrowserRouter, Routes, Route } from 'react-router-dom'
+
+import MainPage from './pages/MainPage'
+import LoginPage from './pages/auth/Login'
+import RegisterPage from './pages/auth/Register'
+import DashboardPage from './pages/app/Dashboard'
+import ClassroomPage from './pages/app/ClassroomPage'
+import {AuthProvider} from './context/AuthContext'
+import { AuthLayout } from './components/AuthLayout'
 
 const App = () => {
-  const { user, loading } = useAuth()
-
-  if (loading) {
-    return <div>Cargando...</div>
-  }
-
   return (
-    <BrowserRouter>
-      <Routes>
-        <Route path="/login" element={<Login />} />
-        <Route path="/register" element={<Register />} />
-        <Route path="/reset-password" element={<ResetPassword />} />
-        <Route path="/update-password" element={<UpdatePassword />} />
-        <Route path="/dashboard" element={user ? <Dashboard /> : <Navigate to="/login" />} />
-        <Route path="/" element={<Navigate to={user ? "/dashboard" : "/login"} />} />
-      </Routes>
-    </BrowserRouter>
+    <AuthProvider>
+      <BrowserRouter>
+        <Routes>
+          <Route path="/" element={<MainPage />}/>
+          <Route path="/login" element={<LoginPage />}/>
+          <Route path="/register" element={<RegisterPage />}/>
+          <Route element={<AuthLayout/>}>
+            <Route path="/dashboard" element={<DashboardPage />}/>
+            <Route path="/classrooms/:id" element={<ClassroomPage />}/>
+          </Route>
+        </Routes>
+      </BrowserRouter>
+    </AuthProvider>
   )
 }
 
