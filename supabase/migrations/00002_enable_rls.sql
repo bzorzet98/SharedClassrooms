@@ -1,37 +1,37 @@
 -- 00002_enable_rls.sql (RLS)
 
------- profiles table RLS policies -------
-ALTER TABLE profiles ENABLE ROW LEVEL SECURITY;
+------ users table RLS policies -------
+ALTER TABLE users ENABLE ROW LEVEL SECURITY;
 
--- My version is redundant because id = profiles.id id alone is pointing to the  profiles.id
---CREATE POLICY "profiles_select_policy" ON profiles
+-- My version is redundant because id = users.id id alone is pointing to the  users.id
+--CREATE POLICY "users_select_policy" ON users
 --    FOR SELECT
 --    USING (
 --        auth.uid() = id AND auth.role() = 'authenticated'
---        AND id = profiles.id
+--        AND id = users.id
 --    );
 
 -- SELECT policy for authenticated users to access their own profile
-CREATE POLICY "profiles_select" ON profiles
+CREATE POLICY "users_select" ON users
     FOR SELECT
     TO authenticated
     USING (auth.uid() = id);
 
 -- INSERT policy for authenticated users that allows them to create a new profile with their own id
-CREATE POLICY "profiles_insert" ON profiles
+CREATE POLICY "users_insert" ON users
     FOR INSERT
     TO authenticated
     WITH CHECK (auth.uid() = id);
 
 -- UPDATE policy for authenticated users to update their own profile
-CREATE POLICY "profiles_update" ON profiles
+CREATE POLICY "users_update" ON users
     FOR UPDATE
     TO authenticated
     USING (auth.uid() = id)
     WITH CHECK (auth.uid() = id);
 
 -- DELETE policy for authenticated users to delete their own profile
-CREATE POLICY "profiles_delete" ON profiles
+CREATE POLICY "users_delete" ON users
     FOR DELETE
     TO authenticated
     USING (auth.uid() = id);
@@ -135,7 +135,7 @@ CREATE POLICY "items_insert" ON items
                 AND can_write = TRUE
         )
         AND (
-            SELECT classrooms.item_count FROM classrooms 
+            SELECT classrooms.items_count FROM classrooms 
             WHERE id = items.classroom_id
         )  < (
             SELECT value::integer FROM app_config

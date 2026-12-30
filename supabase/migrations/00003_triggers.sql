@@ -3,7 +3,7 @@
 CREATE OR REPLACE FUNCTION create_profile()
 RETURNS TRIGGER AS $$
 BEGIN
-    INSERT INTO profiles (id, display_name)
+    INSERT INTO users (id, display_name)
     VALUES (NEW.id, NEW.email);
     INSERT INTO user_limits (user_id)
     VALUES (NEW.id);
@@ -85,7 +85,7 @@ CREATE OR REPLACE FUNCTION increase_classroom_items_count()
 RETURNS TRIGGER AS $$
 BEGIN
     UPDATE classrooms
-    SET item_count = item_count + 1
+    SET items_count = items_count + 1
     WHERE id = NEW.classroom_id;
 
     UPDATE user_limits
@@ -106,7 +106,7 @@ CREATE OR REPLACE FUNCTION decrease_classroom_items_count()
 RETURNS TRIGGER AS $$
 BEGIN
     UPDATE classrooms
-    SET item_count = item_count - 1
+    SET items_count = items_count - 1
     WHERE id = OLD.classroom_id;
 
     UPDATE user_limits
