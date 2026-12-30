@@ -1,49 +1,41 @@
-import { createContext, useContext, useEffect, useState } from 'react'
-import type { Session, User } from '@supabase/supabase-js'
-import { supabase } from '../lib/supabase'
+// Here we have to create the context defining the context type. 
+// Then we have to create the provider, this is not mandatory but keeps the code cleaner than without it. 
+// Then we have to add the useAuth also. 
 
-// Define the COntextType interface for the AuthContext
-interface AuthContextType {
-  session: Session | null
-  user: User | null
-  loading: boolean
-}
+import { createContext, useContext, useState } from 'react';
+import type { AuthContextType } from '../types/auth'
+import type { User } from '../types/user'
+import type { ReactNode } from 'react'
 
-const AuthContext = createContext<AuthContextType>({
-  session: null,
-  user: null,
-  loading: true,
-})
+const AuthContext = createContext< AuthContextType | null>(null)
 
-// Here when we will have to call AuthProvider, we have to pass session, user and loading as props to the AuthProvider component. The AuthProvider component will then provide these values to the rest of the application through the AuthContext.Provider.
-export const AuthProvider = ({ children }: { children: React.ReactNode }) => {
-  const [session, setSession] = useState<Session | null>(null)
-  const [user, setUser] = useState<User | null>(null)
-  const [loading, setLoading] = useState(true)
-
-  useEffect(() => {
-    supabase.auth.getSession().then(({ data: { session } }) => {
-      setSession(session)
-      setUser(session?.user ?? null)
-      setLoading(false)
-    })
-
-    const { data: { subscription } } = supabase.auth.onAuthStateChange(
-      (_event, session) => {
-        setSession(session)
-        setUser(session?.user ?? null)
-        setLoading(false)
-      }
+const AuthProvider = ({children}: {children: ReactNode}) => {
+    const [user, setUser] = useState<User | null>(
+        {
+            id: '123', 
+            display_name: 'bzo98',
+            birthday: null, 
+            created_at: '2026-12-30'
+        }
     )
-
-    return () => subscription.unsubscribe()
-  }, [])
-
-  return (
-    <AuthContext.Provider value={{ session, user, loading }}>
-      {children}
-    </AuthContext.Provider>
-  )
+    
+    const isAuthenticated = user !== null
+    const logout = () => {
+        setUser(null)
+        // Then we have to update this adding the logout with the Supabase Client
+    
+    }
+    return (
+        <AuthContext.Provider value={{user, isAuthenticated, logout}}>
+            {children}
+        </AuthContext.Provider>
+    )
 }
 
-export const useAuth = () => useContext(AuthContext)
+const useAuth = () => {
+  const context = useContext(AuthContext)
+  if (!context) throw new Error('useAuth must be used within AuthProvider')
+  return context  // return the whole context object
+}
+
+export { AuthProvider, useAuth, AuthContext}
